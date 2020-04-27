@@ -7,8 +7,8 @@
 		<version>2.2.3.RELEASE</version>
   </parent>
 	
-  <groupId>Test_Batch</groupId>
-  <artifactId>Test_Batch</artifactId>
+  <groupId>Test_Upload_Batch</groupId>
+  <artifactId>Test_Upload_Batch</artifactId>
   <version>0.0.1-SNAPSHOT</version>
   <build>
     <plugins>
